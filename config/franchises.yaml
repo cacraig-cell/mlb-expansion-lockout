@@ -1,0 +1,45 @@
+# Franchise crosswalk (factual identifiers; validated against data sources in tests/test_crosswalk.py).
+# franch = Lahman franchID. statsapi = MLB Stats API team id. bref = Baseball-Reference team_IDs used 1990-2026.
+# cbsa = US Census CBSA code of home market by era (Canadian teams use StatCan CMA, see census.py).
+franchises:
+  ANA: {name: Angels, statsapi: 108, bref: [CAL, ANA, LAA], cbsa: {1990: "31080"}}
+  ARI: {name: Diamondbacks, statsapi: 109, bref: [ARI], cbsa: {1998: "38060"}}
+  ATL: {name: Braves, statsapi: 144, bref: [ATL], cbsa: {1990: "12060"}}
+  BAL: {name: Orioles, statsapi: 110, bref: [BAL], cbsa: {1990: "12580"}}
+  BOS: {name: Red Sox, statsapi: 111, bref: [BOS], cbsa: {1990: "14460"}}
+  CHC: {name: Cubs, statsapi: 112, bref: [CHC], cbsa: {1990: "16980"}}
+  CHW: {name: White Sox, statsapi: 145, bref: [CHW], cbsa: {1990: "16980"}}
+  CIN: {name: Reds, statsapi: 113, bref: [CIN], cbsa: {1990: "17140"}}
+  CLE: {name: Guardians, statsapi: 114, bref: [CLE], cbsa: {1990: "17410"}}
+  COL: {name: Rockies, statsapi: 115, bref: [COL], cbsa: {1993: "19740"}}
+  DET: {name: Tigers, statsapi: 116, bref: [DET], cbsa: {1990: "19820"}}
+  FLA: {name: Marlins, statsapi: 146, bref: [FLA, MIA], cbsa: {1993: "33100"}}
+  HOU: {name: Astros, statsapi: 117, bref: [HOU], cbsa: {1990: "26420"}}
+  KCR: {name: Royals, statsapi: 118, bref: [KCR], cbsa: {1990: "28140"}}
+  LAD: {name: Dodgers, statsapi: 119, bref: [LAD], cbsa: {1990: "31080"}}
+  MIL: {name: Brewers, statsapi: 158, bref: [MIL], cbsa: {1990: "33340"}}
+  MIN: {name: Twins, statsapi: 142, bref: [MIN], cbsa: {1990: "33460"}}
+  NYM: {name: Mets, statsapi: 121, bref: [NYM], cbsa: {1990: "35620"}}
+  NYY: {name: Yankees, statsapi: 147, bref: [NYY], cbsa: {1990: "35620"}}
+  OAK: {name: Athletics, statsapi: 133, bref: [OAK, ATH], cbsa: {1990: "41860", 2025: "40900"}}
+  PHI: {name: Phillies, statsapi: 143, bref: [PHI], cbsa: {1990: "37980"}}
+  PIT: {name: Pirates, statsapi: 134, bref: [PIT], cbsa: {1990: "38300"}}
+  SDP: {name: Padres, statsapi: 135, bref: [SDP], cbsa: {1990: "41740"}}
+  SEA: {name: Mariners, statsapi: 136, bref: [SEA], cbsa: {1990: "42660"}}
+  SFG: {name: Giants, statsapi: 137, bref: [SFG], cbsa: {1990: "41860"}}
+  STL: {name: Cardinals, statsapi: 138, bref: [STL], cbsa: {1990: "41180"}}
+  TBD: {name: Rays, statsapi: 139, bref: [TBD, TBR], cbsa: {1998: "45300"}}
+  TEX: {name: Rangers, statsapi: 140, bref: [TEX], cbsa: {1990: "19100"}}
+  TOR: {name: Blue Jays, statsapi: 141, bref: [TOR], cbsa: {1990: "CA:Toronto"}}
+  WSN: {name: Nationals, statsapi: 120, bref: [MON, WSN], cbsa: {1990: "CA:Montreal", 2005: "47900"}}
+expansion_candidates:   # CBSA codes for candidate markets (H4 market-size inputs)
+  Salt Lake City: "41620"
+  Nashville: "34980"
+  Portland: "38900"
+  Charlotte: "16740"
+  Raleigh: "39580"
+  Orlando: "36740"
+  Austin: "12420"
+  Sacramento: "40900"
+  Montreal: "CA:Montreal"
+  Vancouver: "CA:Vancouver"

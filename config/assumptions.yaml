@@ -1,0 +1,213 @@
+# ASSUMED and ESTIMATED inputs. Every non-sourced number used by any model lives here.
+# Each entry: value (central), range [low, high] for Monte Carlo / tornado, label, rationale.
+# Labels: ASSUMED (judgement, no direct data) | ESTIMATED (derived from data with method noted)
+# Facts with citations live in config/sources.yaml - do not duplicate them here.
+# Phase 0 version: populated with priors; Phase 2-4 will refine and document derivations.
+
+meta:
+  base_year: 2026
+  currency: nominal USD
+  random_seed: 20261202          # lockout start date
+  monte_carlo_draws: 20000
+
+roster:
+  active_roster_per_team: {value: 26, label: SOURCED, rationale: "'26-man roster' throughout the 2022-26 Basic Agreement (e.g. Art. XX); AP 2021 'start of 26-man rosters'"}
+  forty_man_per_team: {value: 40, label: SOURCED, rationale: "'40-man roster' in the 2022-26 Basic Agreement; Stats API 40Man rosters (P2)"}
+  new_teams: {value: 2, label: ASSUMED, rationale: "Manfred's stated 30->32 plan"}
+
+expansion:
+  fee_per_team_busd:
+    value: 2.5
+    range: [1.5, 3.5]
+    label: ASSUMED
+    rationale: "Center on Passan ~$2.5B (PARTIAL); low = below Manfred's 2021 $2.2B lodestar to allow weak bids; high = above $3B insider talk. Approved by author 2026-12-09"
+  first_season:
+    value: 2030
+    range: [2029, 2032]
+    label: ASSUMED
+    rationale: "Manfred wants approval before Jan 2029; reports suggest play 2030-2032. Baseline approved by author 2026-12-09"
+  fee_payment_schedule: {value: "lump sum at approval", label: ASSUMED, rationale: "Simplification; tested with 3-year installments in sensitivity"}
+  central_revenue_share_of_total:
+    value: 0.35
+    range: [0.25, 0.45]
+    label: ASSUMED
+    rationale: "Share of league revenue distributed equally (national media, MLBAM, licensing). No audited figure; refine from Forbes/Fitch in Phase 2."
+  new_team_revenue_relative_to_median:
+    value: 0.85
+    range: [0.6, 1.1]
+    label: ASSUMED
+    rationale: "New markets (SLC, Nashville) smaller than median MLB market; honeymoon attendance offsets"
+  new_market_incremental_national_revenue_share:
+    value: 0.03
+    range: [0.0, 0.06]
+    label: ASSUMED
+    rationale: "Incremental national media value of 2 new markets as share of central revenue"
+
+finance:
+  owner_discount_rate: {value: 0.08, range: [0.06, 0.12], label: ASSUMED, rationale: "Approx. cost of equity for franchise ownership. Baseline and sensitivity range (6-12%) approved by author 2026-12-09"}
+  revenue_growth_nominal: {value: 0.03, range: [0.0, 0.05], label: ASSUMED, rationale: "Nominal (all PVs discount nominal flows). Recent nominal growth ~3% (2025->26 Forbes +3.2%, PARTIAL). Renamed from revenue_growth_real in P4: the 8% discount rate is nominal."}
+  league_revenue_2026_busd: {value: 12.9, range: [12.1, 13.3], label: ESTIMATED, rationale: "Press-reported unaudited figure (sources.yaml league_revenue_2026); range spans 2024 report to $13.3B Yahoo figure"}
+  horizon_years: {value: 20, range: [10, 30], label: ASSUMED}
+
+lockout:
+  games_lost_scenarios: [0, 30, 60, 162]
+  games_lost_distribution:
+    value: "mixture: P(0)=0.35, P(1-30)=0.25, P(31-60)=0.20, P(61-162)=0.20"
+    label: ASSUMED
+    rationale: "Subjective prior; 1994-95 lost 948 games, 2021-22 lost 0 after rescheduling. Will be stress-tested."
+  owner_revenue_loss_per_lost_game_share: {value: 1.0, range: [0.8, 1.0], label: ASSUMED, rationale: "Fraction of per-game revenue lost (some media rights fees may be deferred, not lost)"}
+
+players:
+  stipend_total_usd: {value: 225000, label: SOURCED, rationale: "see sources.yaml mlbpa_stipend (PARTIAL)"}
+  stipend_taxable: {value: true, label: ASSUMED, rationale: "Treated as taxable income; verify"}
+  agent_fee: {value: 0.04, range: [0.03, 0.05], label: ASSUMED, rationale: "MLBPA caps agent fees at 5%; 4% typical"}
+  union_dues_annual_usd: {value: 0, label: ASSUMED, rationale: "Placeholder; refine"}
+  crra_risk_aversion: {value: 2.0, range: [1.0, 4.0], label: ASSUMED, rationale: "Standard macro/household-finance range"}
+  pay_periods_in_season: {value: 13, label: ASSUMED, rationale: "Semi-monthly paychecks Apr-Sep (approx.); verify against CBA Article VI"}
+
+bargaining:
+  nash_beta_players: {value: 0.5, range: [0.3, 0.7], label: ASSUMED, rationale: "Symmetric Nash baseline; sensitivity 0.3-0.7 (approved by author 2026-12-09)"}
+
+scenarios:
+  hold_fixed_non_cap_terms:
+    value: true
+    label: ASSUMED
+    rationale: >-
+      MLB's other 2027 offers ($1.0M/$0.9M minimum + >=$100K pre-arb bonus, pre-arb pool $65M,
+      earlier free agency at 5 yrs for age-30 players, QO elimination) are held FIXED across
+      status quo / cap-only / cap+floor so comparisons isolate the payroll system (author decision 2026-12-09).
+      Caveat: in reality these terms are bargaining currency and would differ by regime.
+  revenue_trueup_mechanism:
+    value: carryover
+    alternatives: [carryover, escrow]
+    label: ASSUMED
+    rationale: >-
+      Base case = MLB's reported current mechanism: aggregate over/under-payment vs. the 50% share
+      is carried forward into future cap/floor levels (up to 2-year lag), no in-season withholding
+      (sources.yaml escrow_status, PARTIAL). Alternative = escrow: a share of each player's salary
+      withheld in-season and clawed back at year end if players' share exceeds 50%.
+  escrow_withholding_rate:
+    value: 0.10
+    range: [0.0, 0.20]
+    label: ASSUMED
+    rationale: "Escrow-scenario only. NHL's post-2013 escrow rates varied roughly 10-20%+ (to be sourced in P1/P2); used only in the alternative scenario."
+
+player_tiers:
+  # Service time is NOT published by any accessible source (MLB Stats API has debut date only).
+  # Proxy: number of prior MLB seasons with >=1 appearance (B-Ref). Overstates service for
+  # September call-ups / optioned players; understates nothing. Label ESTIMATED.
+  service_proxy: {value: "prior MLB seasons with an appearance", label: ESTIMATED, rationale: "No service-time data source reachable; documented bias: upward for shuttle players"}
+  pre_arb_max_service: {value: 2, label: ASSUMED, rationale: "<3 years -> pre-arbitration (ignores Super Two, ~22% of 2-3 yr class)"}
+  arb_max_service: {value: 5, label: ASSUMED, rationale: "3-5 years -> arbitration; >=6 -> free-agent eligible"}
+  star_salary_2026usd: {value: 20000000, range: [15000000, 30000000], label: ASSUMED, rationale: "Star tier = free agents (or extended players) earning >= $20M in 2026 dollars; MLB average ~$5.3M"}
+
+# ---------------------------------------------------------------------------------------------------------------
+# PHASE 4 (added 2026-12-09). Distribution for Monte Carlo: uniform over `range` unless `dist` says otherwise.
+# ---------------------------------------------------------------------------------------------------------------
+p4:
+  horizon_start: {value: 2027, label: ASSUMED, rationale: "First season under any new CBA; PV base year = 2026 (cash flows discounted from 2027)"}
+  horizon_years: {value: 20, range: [10, 30], label: ASSUMED, rationale: "Expansion is permanent; 20 years ~ three CBA cycles. An evaluation choice, not a state of the world: drawn 10-30 in the baseline and reported fixed at 10/20/30 (p4_mc_prior_specs.csv). Incumbent dilution and player gains are truncated at the horizon while the buyer WTP includes a resale (terminal) value, so longer horizons lower the owner package; see paper Section 8."}
+  regime_start: {value: 2028, label: SOURCED, rationale: "MLB Nov-3 proposal sets cap/floor from 2028 (sources.yaml mlb_proposal_2026_11_03); 2027 treated as status-quo terms in every scenario"}
+  cap_floor_indexing: {value: "indexed to league revenue after 2028", label: ASSUMED, rationale: "Consistent with a 50/50 revenue share; MLB has not published the escalator"}
+  floor_phase_in_2028: {value: 0.90, label: SOURCED, rationale: "Clubs may be at 90% of floor in 2028 (sources.yaml floor_phase_in_90pct, PARTIAL); full floor from 2029"}
+  revenue_share_players: {value: 0.50, label: SOURCED, rationale: "50/50 split in MLB proposal (sources.yaml)"}
+  revenue_definition_ratio:
+    value: 1.0
+    range: [0.90, 1.05]
+    label: ASSUMED
+    rationale: "MLB's 'defined baseball revenue' relative to the ~$12.9B league revenue estimate. Unknown; Forbes' 2025-season total is $12.35B (0.96x). Critical: it decides whether 50% is a raise or a cut versus today's ~48.7% CBT/revenue share."
+  sq_player_share:
+    value: derived
+    label: ESTIMATED
+    rationale: "Status-quo players' share = 2026 CBT payroll (M2, SOURCED, $6.28B) / league revenue draw. Held constant over the horizon (no trend in 2017-26 is assumed)."
+  sq_share_on_new_revenue:
+    value: 1.0
+    range: [0.5, 1.0]
+    label: ASSUMED
+    rationale: "Uncapped regimes with 32 clubs: fraction of the status-quo labour share s0 that players capture on the revenue the 2 new clubs add. 1.0 = share-preserving (more bidders keep labour's share); 0.5 = players get half their usual share of the new revenue."
+  carryover_lag_years: {value: 2, label: SOURCED, rationale: "Over/under-payment vs 50% carried into cap/floor 2 years later (sources.yaml escrow_status, PARTIAL)"}
+  cap_only_reallocation_share:
+    value: 0.25
+    range: [0.0, 0.5]
+    label: ASSUMED
+    rationale: "Cap-only: share of payroll that capped clubs must shed which is re-spent by uncapped clubs (talent moves, some salary follows). 0 = pure transfer to owners; 0.5 = half re-spent."
+  new_club_payroll_percentile_sq:
+    value: 0.25
+    range: [0.10, 0.50]
+    label: ASSUMED
+    rationale: "Expansion clubs' payroll in an uncapped world = this percentile of incumbents' CBT payrolls (past expansion clubs started with low payrolls)"
+  arb_share_of_payroll_change:
+    value: 0.15
+    range: [0.0, 0.30]
+    label: ASSUMED
+    rationale: "Of any change in a club's payroll, the share borne by arbitration-eligible players; the rest falls on free-agent-eligible players. Pre-arb pay is CBA-set (held fixed)."
+  fee_years_before_first_season: {value: 2, label: ASSUMED, rationale: "Fee paid at approval, two seasons before play (expansion draft + construction lead time)"}
+  floor_wins_beta:
+    value: 0.0405
+    range: [0.0175, 0.0635]
+    dist: uniform
+    sensitivity_dists: ["triangular mode=low (lagged)", "triangular mode=high (team FE)"]
+    label: ESTIMATED
+    rationale: "Win% per log-point of relative payroll: P3c lagged spec (M3, 0.0175) to within-team FE (M2, 0.0635), 1990-2016 Lahman. Author decision: carry the range, uniform baseline."
+  # ---- lockout / disagreement ----
+  games_lost_draw:
+    value: "mixture P(0)=0.35, U(1,30)=0.25, U(31,60)=0.20, U(61,162)=0.20"
+    label: ASSUMED
+    rationale: "Same subjective prior as lockout.games_lost_distribution; scenarios 0/30/60/162 reported separately"
+  owner_variable_cost_share:
+    value: 0.30
+    range: [0.10, 0.50]
+    label: ASSUMED
+    rationale: "Share of non-player operating costs avoided per game not played (game-day staff, travel). Non-player costs from Forbes 2026 list: revenue $12.35B - OI $0.08B - CBT payroll $6.06B ~ $6.2B."
+  post_stoppage_revenue_hit:
+    value: 0.02
+    range: [0.0, 0.05]
+    label: ASSUMED
+    rationale: "Fraction of next-season league revenue lost to fan backlash after a stoppage with games lost. No sourced estimate in this repo; 1995 attendance fell after the strike (to be sourced). Applied only in the disagreement path."
+  # ---- labor demand (H1) ----
+  mlb_min_new_players_usd: {value: 900000, label: ASSUMED, rationale: "MLB offer for <2 yrs service (SOURCED offer, held FIXED across scenarios per author decision)"}
+  aaa_salary_usd:
+    value: 40000
+    range: [30000, 60000]
+    label: ASSUMED
+    rationale: "Annual pay of a non-40-man Triple-A player (2023 MiLB CBA scale, not verified in this environment). Outside option of new MLB job holders."
+  forty_man_minor_salary_usd:
+    value: 65000
+    range: [57000, 120000]
+    label: ASSUMED
+    rationale: "Minor-league split salary of a 40-man player on an optional assignment (first vs later 40-man contract; MiLB CBA, not verified here)"
+  # ---- liquidity (H3): representative players. All ASSUMED (no data on players' balance sheets). ----
+  liquidity_types:
+    forty_man_minor: {salary: 65000, months_fixed_cost: 4000, savings_rate: 0.10, state_local_tax: 0.05, agent_fee: 0.0, prior_years: 2, mlb_share_of_season: 0.0}
+    rookie_min_nyc: {salary: 780000, months_fixed_cost: 9000, savings_rate: 0.25, state_local_tax: 0.10, agent_fee: 0.04, prior_years: 1, mlb_share_of_season: 1.0}
+    arb_mid_market: {salary: 4000000, months_fixed_cost: 20000, savings_rate: 0.30, state_local_tax: 0.05, agent_fee: 0.04, prior_years: 4, mlb_share_of_season: 1.0}
+    star_30m: {salary: 30000000, months_fixed_cost: 150000, savings_rate: 0.40, state_local_tax: 0.08, agent_fee: 0.04, prior_years: 8, mlb_share_of_season: 1.0}
+  liquidity_rationale: >-
+    Fixed monthly costs (housing in a high-cost city, family, staff/mortgages), savings rates and state+local+jock
+    tax rates are ASSUMED. Liquid savings at the lockout = savings_rate x after-tax income x min(prior_years, 3)
+    (older savings assumed illiquid or committed). Federal tax uses 2025 single-filer brackets (from IRS
+    tables, recalled not fetched: ASSUMED), FICA 7.65% to the SS wage base + 0.9% Medicare surtax.
+    The stipend (SOURCED, PARTIAL) is $15K/month Jan-Mar and $30K/month Apr-Sep for players who opt in.
+  liquidity_fixed_cost_scale: {value: 1.0, range: [0.6, 1.5], label: ASSUMED, rationale: "Scales all fixed costs in sensitivity"}
+  liquidity_savings_scale: {value: 1.0, range: [0.5, 1.5], label: ASSUMED, rationale: "Scales all savings rates in sensitivity"}
+  # ---- bargaining (H5) ----
+  franchise_appreciation_nominal:
+    value: 0.072
+    range: [0.03, 0.111]
+    label: ESTIMATED
+    rationale: "Annual nominal appreciation of an expansion club's market value (terminal/resale value at the horizon end). BASE (author decision 2026-12-10, conservative) = 2016->2025 CAGR of the summed Forbes values of all 30 clubs, 7.2%/yr (Forbes via Wikipedia, ESTIMATED; outputs/tables/p4_franchise_appreciation.csv). Full-period 2012->2025 rate 11.1%/yr is the upper end and a named sensitivity. Low end 3% = nominal revenue growth (no further rise in value/revenue multiples). Historical appreciation includes multiple expansion that need not repeat."
+  endogenous_fee:
+    value: true
+    label: ASSUMED
+    rationale: "Author decision 2026-12-10: fee per club = min($2.5B, buyer's maximum willingness to pay), WTP = PV at the 8% discount rate of the new club's operating cash flow plus its 2046 market value, expressed in fee-year dollars. A buyer will not pay more than WTP; if WTP <= 0 there is no buyer (fee 0). Exogenous $2.5B kept as sensitivity."
+  new_club_value_basis:
+    value: "median 2025 Forbes club value x new-club revenue relative to median"
+    label: ESTIMATED
+    rationale: "Terminal value must not depend on the price paid (else WTP is circular). The club's 2025-equivalent market value is the median Forbes value (2025 season; Manfred's 'lodestar' is average franchise value) scaled by new_team_revenue_relative_to_median, then compounded at franchise_appreciation_nominal to the horizon end."
+  balance_cost_appendix_losses: [0.01, 0.02, 0.03]
+  balance_cost_appendix_years: 9
+  player_discount_rate:
+    value: 0.15
+    range: [0.08, 0.30]
+    label: ASSUMED
+    rationale: "Players' effective annual discount rate in the Rubinstein check: short careers + liquidity constraints (H3) make the median player less patient than owners"

@@ -1,0 +1,5 @@
+# Literal numbers in the paper that are not values in any table/config, each with the reason it is legitimate.
+"729": "rank bounds of today's marginal 52 MLB jobs (26 x 28 + 1 = 729 to 780); encoded in p4_h1_frontier.csv column names"
+"780": "rank bound, see 729"
+"781": "rank bound of the next 52 jobs (781 to 832), p4_h1_frontier.csv column names"
+"832": "rank bound, see 781"

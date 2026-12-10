@@ -1,0 +1,13 @@
+loss_first_season,phase_out_years,scenario,p_both_better_vs_SQ30,p_both_better_no_cost,label
+0.01,9,SQ_32,0.98115,0.98955,ESTIMATED (appendix)
+0.01,9,CAP_32,0.0003,0.0009,ESTIMATED (appendix)
+0.01,9,CF_32,0.41145,0.45525,ESTIMATED (appendix)
+0.01,9,CFE_32,0.34735,0.3841,ESTIMATED (appendix)
+0.02,9,SQ_32,0.95235,0.98955,ESTIMATED (appendix)
+0.02,9,CAP_32,0.0001,0.0009,ESTIMATED (appendix)
+0.02,9,CF_32,0.36565,0.45525,ESTIMATED (appendix)
+0.02,9,CFE_32,0.3082,0.3841,ESTIMATED (appendix)
+0.03,9,SQ_32,0.87225,0.98955,ESTIMATED (appendix)
+0.03,9,CAP_32,0.0,0.0009,ESTIMATED (appendix)
+0.03,9,CF_32,0.31845,0.45525,ESTIMATED (appendix)
+0.03,9,CFE_32,0.27095,0.3841,ESTIMATED (appendix)

@@ -1,0 +1,25 @@
+source,purpose,url,status,detail,tested
+Lahman (Chadwick GitHub mirror),team/player history 1871-2025,https://raw.githubusercontent.com/chadwickbureau/baseballdatabank/master/core/Teams.csv,NOT_FOUND,404,2026-12-09
+Lahman (seanlahman.com),team/player history,https://www.seanlahman.com/baseball-archive/statistics/,NOT_FOUND,404,2026-12-09
+Lahman (SABR),team/player history,https://sabr.org/lahman-database/,PROXY_BLOCKED,"HTTPSConnectionPool(host='sabr.org', port=443): Max retries exceeded with url: /lahman-database/ (Caused by ProxyError('",2026-12-09
+MLB Stats API,"standings, rosters, MLB+MiLB stats 2026",https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026,OK,200,2026-12-09
+MLB Stats API (AAA stats),AAA player stats for replacement frontier,https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportId=11&season=2025&limit=1&playerPool=ALL,OK,200,2026-12-09
+Baseball-Reference WAR (batting),player-season WAR + salary,https://www.baseball-reference.com/data/war_daily_bat.txt,OK,200,2026-12-09
+Baseball-Reference WAR (pitching),player-season WAR + salary,https://www.baseball-reference.com/data/war_daily_pitch.txt,OK,200,2026-12-09
+Baseball-Reference league pages,standings/run environment,https://www.baseball-reference.com/leagues/majors/2025.shtml,OK,200,2026-12-09
+FanGraphs (pybaseball),"WAR, AAA leaderboards",https://www.fangraphs.com/api/leaders/major-league/data?pos=all&stats=bat&lg=all&qual=0&season=2025&season1=2025&ind=0&pageitems=10,SITE_BLOCKED,HTTP 403 (bot protection / challenge page),2026-12-09
+Cot's Baseball Contracts,"team payrolls, CBT payrolls",https://legacy.baseballprospectus.com/compensation/cots/,SITE_BLOCKED,HTTP 200 (bot protection / challenge page),2026-12-09
+Spotrac,team payrolls,https://www.spotrac.com/mlb/payroll/,SITE_BLOCKED,HTTP 403 (bot protection / challenge page),2026-12-09
+Forbes,franchise valuations/revenue (third-party estimates),https://www.forbes.com/mlb-valuations/list/,SITE_BLOCKED,HTTP 403 (bot protection / challenge page),2026-12-09
+Retrosheet,game logs,https://www.retrosheet.org/gamelogs/index.html,OK,200,2026-12-09
+NHL API,NHL standings,https://api-web.nhle.com/v1/standings/2024-04-18,OK,200,2026-12-09
+Hockey-Reference,NHL standings 1990-2026,https://www.hockey-reference.com/leagues/NHL_2004.html,OK,200,2026-12-09
+Basketball-Reference,NBA standings,https://www.basketball-reference.com/leagues/NBA_2024.html,OK,200,2026-12-09
+Pro-Football-Reference,NFL standings,https://www.pro-football-reference.com/years/2024/,SITE_BLOCKED,HTTP 403 (bot protection / challenge page),2026-12-09
+nflverse (GitHub raw),NFL game results,https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv,OK,200,2026-12-09
+Wikipedia,"league/season tables, event timelines",https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout,OK,200,2026-12-09
+MLB.com news,proposal details,https://www.mlb.com/news/mlb-increases-cap-and-floor-in-latest-proposal-sets-2028-target,OK,200,2026-12-09
+ESPN,"news, stipend details",https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028,SITE_BLOCKED,HTTP 202 (bot protection / challenge page),2026-12-09
+Census (MSA population),market size,https://www2.census.gov/programs-surveys/popest/datasets/,OK,200,2026-12-09
+FRED (CPI-U),deflator,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL,ERROR,"ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",2026-12-09
+PyPI,package installs,https://pypi.org/simple/pybaseball/,OK,200,2026-12-09

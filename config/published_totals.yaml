@@ -1,0 +1,36 @@
+# Published league-wide salary benchmarks used as DENOMINATORS for payroll coverage ratios.
+# AP Opening Day average salary (players on opening-day rosters + injured lists).
+# Verification: VERIFIED for 2017-2023, 2025, 2026 = AP text read via ESPN reprints (src/ingest/ap_salaries.py ->
+# data/processed/ap_league_averages.csv). 2024 is rounded in the only syndicated source (PARTIAL).
+ap_opening_day_avg_salary_usd:
+  2017: {value: 4451508, verification: VERIFIED, source: "AP 2023 historical table via ESPN print 36070487"}
+  2018: {value: 4411580, verification: VERIFIED, source: "AP 2023 historical table via ESPN print 36070487"}
+  2019: {value: 4375486, verification: VERIFIED, source: "AP 2023 historical table via ESPN print 36070487"}
+  2021: {value: 4167164, verification: VERIFIED, source: "AP 2023 historical table via ESPN print 36070487"}
+  2022: {value: 4415275, verification: VERIFIED, source: "AP 2023 historical table via ESPN print 36070487 (AP's 2022 story said 4,414,184; later revised)"}
+  2023: {value: 4907108, verification: VERIFIED, source: "AP 2023 study via ESPN print 36070487"}
+  2024: {value: 4980000, verification: PARTIAL, source: "AP 2025 study: 'average was $4.98 million at the start of last season' (rounded)"}
+  2025: {value: 5160245, verification: VERIFIED, source: "AP 2025 study via ESPN print 44502095"}
+  2026: {value: 5335966, verification: VERIFIED, source: "AP 2026 study via ESPN print 48437380"}
+  # 2020: AP average $1,295,942 is prorated for 60 games on 30-man rosters -> NOT used as a denominator
+ap_player_count:
+  2021: {value: 902, verification: VERIFIED, source: "AP 2021 via ESPN print 31270164"}
+  2022: {value: 975, verification: VERIFIED, source: "AP 2022 via ESPN print 33739094 (incl. restricted + bereavement lists)"}
+  2023: {value: 943, verification: VERIFIED, source: "AP 2023 via ESPN print 36070487"}
+  2025: {value: 953, verification: VERIFIED, source: "AP 2025 via ESPN print 44502095"}
+  2026: {value: 942, verification: VERIFIED, source: "AP 2026 study via ESPN print 48437380"}
+  default_assumed: {value: 940, label: ASSUMED, rationale: "26-man rosters x 30 + ~160 IL players; used where AP count not sourced (~±3%)"}
+mlbcom_2026_cbt_aggregates:
+  # Derived from SOURCED MLB.com figures (sources.yaml). CBT-payroll basis (AAV + benefits).
+  end_of_season_2026:
+    floor_teams: [FLA, CLE, STL, TBD, WSN, CHW, MIN, COL, PIT, OAK, CIN, MIL]
+    floor_teams_total_musd: 1526.4   # 12 x 180.2 - 636
+    cap_teams: [LAD, NYM, NYY, PHI, TOR, SDP, BOS, CHC]
+    cap_teams_total_musd: 2593.6     # 8 x 258.2 + 528
+    label: ESTIMATED
+    note: "Exact only if every listed team sits strictly below floor/above cap (true by construction of MLB's statement)."
+  opening_day_2026:
+    floor_teams_total_musd: 1437.4   # 12 x 171.2 - 617
+    cap_teams_total_musd: 2540.4     # 8 x 245.3 + 578
+    label: ESTIMATED
+    note: "MLB.com July 2026 explainer did not list which 12/8 teams; totals only."

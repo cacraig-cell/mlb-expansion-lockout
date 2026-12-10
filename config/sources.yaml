@@ -1,0 +1,244 @@
+# SOURCED facts ledger. Every factual number used in the paper must appear here.
+#
+# verification levels:
+#   VERIFIED   - page text read directly by our scripts on `accessed`; quote is verbatim
+#   PARTIAL    - seen only in search-engine result summaries (page blocked to us), or
+#                consistent across several secondary outlets but primary not read
+#   UNVERIFIED - asserted in project brief / single weak source; do not use as SOURCED
+#
+# party: who published it (mlb = league, mlbpa = union, media = independent press,
+#        third_party = e.g. Forbes estimates). League/union sources are interested parties.
+
+lockout_start:
+  value: "2026-12-02 00:01 ET"
+  label: SOURCED
+  verification: VERIFIED
+  party: media
+  source: "Wikipedia, '2026 Major League Baseball lockout' (citing AP, Brandt & Blum, 2026-12-03; BBC, 2026-12-02)"
+  url: https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout
+  accessed: 2026-12-09
+  quote: "an ongoing work stoppage which began at 12:01 a.m. EST on December 2, 2026, when the Major League Baseball (MLB) owners unanimously voted to lockout players"
+
+mlb_proposal_2026_11_03:
+  cap_2028_musd: 258.2
+  floor_2028_musd: 180.2
+  start_season: 2028
+  payroll_basis: "CBT payroll (AAV, incl. player benefits, excl. amateur signing bonuses)"
+  revenue_split: "50/50 of baseball revenue + centralized media revenue from 2028"
+  clubs_below_floor: 12
+  aggregate_to_reach_floor_musd: 636
+  clubs_above_cap: 8
+  aggregate_cut_to_cap_musd: 528
+  payroll_reference: "end-of-season 2026 payrolls"
+  label: SOURCED
+  verification: VERIFIED
+  party: mlb
+  source: "MLB.com, 'MLB increases cap and floor in latest proposal, sets 2028 target' (published 2026-11-04T00:33Z, i.e. evening of Tue 2026-11-03 ET)"
+  url: https://www.mlb.com/news/mlb-increases-cap-and-floor-in-latest-proposal-sets-2028-target
+  accessed: 2026-12-09
+  quotes:
+    - "the 2028 floor set at $180.2 million and the 2028 cap set at $258.2 million"
+    - "12 clubs (Marlins, Guardians, Cardinals, Rays, Nationals, White Sox, Twins, Rockies, Pirates, Athletics, Reds and Brewers) would be required to increase payroll by a combined $636 million to meet the floor"
+    - "Eight clubs (Dodgers, Mets, Yankees, Phillies, Blue Jays, Padres, Red Sox and Cubs) would be required to reduce their payroll by a combined $528 million"
+    - "Salary cap and floor figures utilize CBT payrolls, which would continue to include benefit costs (while excluding signing bonuses to amateur players)"
+    - "transitioning to sharing baseball revenue with the players on a 50/50 split and centralizing media revenues in 2028"
+
+mlb_proposal_initial_2027:
+  cap_2027_musd: 245.3
+  floor_2027_musd: 171.2
+  term_years: 7
+  clubs_below_floor_od2026: 12
+  aggregate_to_reach_floor_musd: 617
+  clubs_above_cap_od2026: 8
+  aggregate_cut_to_cap_musd: 578
+  max_disparity_ratio: 1.4
+  label: SOURCED
+  verification: VERIFIED
+  party: mlb
+  source: "MLB.com, 'MLB proposes salary cap, salary floor system' (published 2026-07-31); Wikipedia dates initial proposal to May 2026"
+  url: https://www.mlb.com/news/mlb-proposed-salary-cap-floor-system
+  accessed: 2026-12-09
+  quotes:
+    - "the 2027 salary cap ... would be set at $245.3 million, while a salary floor ... would be set at $171.2 million"
+    - "Based on 2026 payrolls as of Opening Day, 12 Clubs would need to increase their payrolls by a combined $617 million"
+    - "The cap figure would require eight Clubs to reduce payroll by a combined $578 million"
+    - "MLB is proposing that players would be guaranteed a 50 percent share of leaguewide revenue"
+
+escrow_status:
+  value: "Escrow on individual contracts reportedly DROPPED; replaced by carry-forward of aggregate over/underpayment into future cap/floor (up to 2-year revenue lag)"
+  label: SOURCED
+  verification: PARTIAL
+  party: media
+  source: "ESPN 'MLB drops escrow provision in salary cap proposal as talks take holiday hiatus'; ABC News/AP; Front Office Sports (seen via search summaries; ESPN blocks automated reads)"
+  url: https://www.espn.com/mlb/story/_/id/50584880/mlb-drops-contract-escrow-provision-salary-cap-proposal
+  accessed: 2026-12-09
+  note: "Project brief described escrow tied to the 50% share; that appears superseded. Treat revenue true-up as a carry-forward, not escrow."
+
+floor_phase_in_90pct:
+  value: "Clubs may be as low as 90% of floor in 2028 ($162.18M) but must average full floor over 3 years"
+  label: SOURCED
+  verification: PARTIAL
+  party: media
+  source: "AP via WTAE/MPR News, 2026-11-04 (search summaries)"
+  url: https://www.mprnews.org/story/2026/11/04/major-league-baseball-proposes-delaying-salary-cap-start-until-2028-in-talks-with-players
+
+minimum_salary_2026:
+  value_usd: 780000
+  label: SOURCED
+  verification: VERIFIED
+  party: mlb
+  source: MLB.com 2026-11-04 (as above)
+  url: https://www.mlb.com/news/mlb-increases-cap-and-floor-in-latest-proposal-sets-2028-target
+  quote: "MLB will increase the minimum salary from $780,000 to $1 million in 2027 for players with at least two years of service, and $900,000 for players with less than two years of service"
+
+mlb_offer_2027_minimum:
+  min_2plus_years_usd: 1000000
+  min_under2_years_usd: 900000
+  pre_arb_bonus_floor_usd: 100000
+  pre_arb_pool_2026_musd: 50
+  pre_arb_pool_2027_musd: 65
+  cbt_bonus_full_service_2026_usd: 285000
+  label: SOURCED
+  verification: VERIFIED
+  party: mlb
+  url: https://www.mlb.com/news/mlb-increases-cap-and-floor-in-latest-proposal-sets-2028-target
+
+cbt:
+  thresholds_musd: {2022: 230, 2023: 233, 2024: 237, 2025: 241, 2026: 244}
+  base: {first: 0.20, second: 0.30, third_plus: 0.50}
+  surcharges: {"20-40M": 0.12, "40-60M_first": 0.425, "40-60M_repeat": 0.45, "60M+": 0.60}
+  label: SOURCED
+  verification: VERIFIED
+  party: mlb
+  url: https://www.mlb.com/glossary/transactions/competitive-balance-tax
+  accessed: 2026-12-09
+  quote: "2022: $230 million 2023: $233 million 2024: $237 million 2025: $241 million 2026: $244 million"
+  primary_check: "Matches Basic Agreement Art. XXIII(B)(2) text (read 2026-12-09)"
+
+league_revenue_2026:
+  value_busd: 12.9
+  label: SOURCED   # third-party/press estimate of unaudited figure -> treat as ESTIMATED in models
+  verification: PARTIAL
+  party: media
+  source: "Reported ~$12.9B (AP-attributed in several outlets; Deseret attributes to clubs' Financial Information Questionnaires); Forbes reports +3.2% vs 2025. Seen via search summaries only."
+  url: https://www.deseret.com/sports/2026/12/01/mlb-lockout-looms-over-owners-demand-for-a-salary-cap/
+  note: "MLB does not publish audited financials. Use as ESTIMATED with range in assumptions.yaml."
+
+league_revenue_2024:
+  value_busd: 12.1
+  verification: PARTIAL
+  source: CBS Sports, 'MLB reports record $12.1 billion in revenues for 2024 season'
+  url: https://www.cbssports.com/mlb/news/mlb-reports-record-12-1-billion-in-revenues-for-2024-season
+
+revenue_growth_since_2003:
+  value_busd: 9.2
+  verification: VERIFIED
+  party: mlb
+  url: https://www.mlb.com/news/commissioner-rob-manfred-discusses-salary-cap-and-floor-proposals
+  quote: "Since 2003, revenues have grown $9.2 billion, but player salaries have grown at a rate of only 35% during that period."
+
+ap_opening_day_2026:
+  avg_salary_musd: 5.34
+  avg_salary_growth: 0.034
+  top_payroll: "Mets, ~$358.4M (AP)"
+  players_counted: 942
+  verification: PARTIAL
+  party: media
+  source: "AP study, 2026-04-09 (search summaries; full 30-team table NOT retrieved)"
+  url: https://www.foxsports.com/articles/mlb/ap-study-mlb-average-salary-hits-a-record-534m-as-the-mets-lead-spending-again
+
+cba_expansion_clause:
+  value: "Art. XV(G): Clubs may add up to two Expansion Clubs during the term; notice to MLBPA; MLBPA may reopen 'solely' as to the effect on Players, on 10 days' written notice. No veto."
+  verification: VERIFIED
+  party: primary (Basic Agreement text)
+  source: "2022-2026 Basic Agreement, Art. XV(G), p. 77 (442-page PDF). Read from an unofficial public GitHub mirror (vincepipitone/rosterbook public/cba/2022-2026-basic-agreement.pdf, sha256 204a4b2c...e038), because mlbplayers.com is not reachable here. Integrity cross-checks against independently sourced terms all match: minimum salary 2022-24 ($700K/$720K/$740K, Art. VI(A)), CBT thresholds $230-244M (Art. XXIII(B)(2))."
+  url: https://github.com/vincepipitone/rosterbook/blob/main/public/cba/2022-2026-basic-agreement.pdf
+  official_url: https://www.mlbplayers.com/cba
+  accessed: 2026-12-09
+  local_copy: data/manual/cba_2022_2026.pdf (gitignored)
+  quote: "During the term of this Agreement, the Clubs have the right to expand the number of Major League Clubs by adding up to two (2) new Expansion Clubs. Notice of a decision to expand by two Clubs shall promptly be given to the Association and the Association may reopen this Agreement with reference solely to the effect upon the Players of such expansion, upon the giving of 10 days' written notice."
+  caveat: "The 2022-26 term expired Dec 1, 2026; the clause governs only expansion decided during that term. A 2030 expansion will be bargained in the successor agreement."
+
+upc_payment_schedule:
+  value: "Uniform Player's Contract para. 2: salary paid in semi-monthly installments after the championship season begins, unless a special covenant modifies it. So an offseason-only lockout withholds no MLB salary; lost games do."
+  verification: VERIFIED
+  party: primary (Basic Agreement, Schedule A, p. 404)
+  url: https://github.com/vincepipitone/rosterbook/blob/main/public/cba/2022-2026-basic-agreement.pdf
+  accessed: 2026-12-09
+  quote: "the Club will pay the Player the sum of $ ... in semi-monthly installments after the commencement of the championship season(s) covered by this contract except as the schedule of payments may be modified by a special covenant."
+  used_in: H3 liquidity model (P4)
+
+expansion_timeline:
+  value: "Manfred hopes to expand to 32 before his term ends January 2029; conditioned on Rays stadium deal (since reached per Wikipedia)"
+  verification: VERIFIED
+  party: media
+  url: https://en.wikipedia.org/wiki/Major_League_Baseball_expansion
+  accessed: 2026-12-09
+  quote: "Manfred said that he hoped the league would expand to 32 teams before his term expires in January 2029"
+
+expansion_fee:
+  manfred_lodestar_2021_busd: 2.2
+  passan_estimate_busd: 2.5
+  high_estimates_busd: 3.0
+  verification: "2.2 VERIFIED (Wikipedia); 2.5 and 3.0 PARTIAL (search summaries of ESPN/Passan, EssentiallySports)"
+  urls:
+    - https://en.wikipedia.org/wiki/Major_League_Baseball_expansion
+    - https://www.espn.com/mlb/story/_/id/49863028/mlb-expansion-favorites-candidates-salt-lake-city-nashville-montreal-raleigh
+  quote: "After Sportico estimated the average value of an MLB franchise to be $2.2 billion in April 2021, Manfred called it a 'lodestar' for negotiations for an expansion fee"
+
+expansion_candidates:
+  value: [Salt Lake City, Nashville, Portland, Montreal, Charlotte, Raleigh, Orlando, Austin, Sacramento, Vancouver]
+  frontrunners_reported: [Salt Lake City, Nashville]
+  verification: "list VERIFIED (Wikipedia map); frontrunners PARTIAL (ESPN via search)"
+  urls:
+    - https://en.wikipedia.org/wiki/Major_League_Baseball_expansion
+    - https://www.espn.com/mlb/story/_/id/49863028/mlb-expansion-favorites-candidates-salt-lake-city-nashville-montreal-raleigh
+
+mlbpa_stipend:
+  max_total_usd: 225000
+  schedule: "payments Jan-Mar (reported $15K first installment), then $30,000/month Apr-Sep 2027"
+  eligibility: "opt-in; any locked-out player eligible; many veterans reportedly not opting in"
+  reserves: "Union memo (via The Athletic): war chest can continue stipends through 2028; board reconvenes if no CBA by end of Sep 2027"
+  union_assets_conflict: "~$519M (start of 2026) vs ~$415M cash/Treasuries/investments (end 2025) - reports disagree"
+  verification: PARTIAL
+  party: media
+  urls:
+    - https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028
+    - https://mlbtraderumors.com/2026/12/mlbpa-stipends-225k-per-year-2028.html
+  derived_check: "225,000 - 6 x 30,000 = 45,000 = 3 x 15,000 (Jan-Mar), consistent with reports [ESTIMATED derivation]"
+
+talks_status_2026_12_09:
+  value: "First post-lockout bargaining session Thu 2026-12-10 at commissioner's office; another planned 2026-12-17; MLB portion of Winter Meetings (Dec 7-9, San Diego) canceled"
+  verification: PARTIAL
+  party: media
+  url: https://www.washingtonpost.com/sports/mlb/2026/12/08/mlb-lockout-negotiations/ea04d142-f357-11f1-86fa-1c77a3d526b5_story.html
+
+milb_lockout_scope:
+  value: "MiLB players operate under a separate CBA (expires after 2027) and will play in 2027, except MiLB players on 40-man rosters, who are locked out"
+  verification: VERIFIED
+  url: https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout
+  modelling_relevance: "40-man players optioned to AAA lose MiLB pay during lockout -> include in liquidity model"
+
+minimum_salary_by_season_usd:
+  values: {2017: 535000, 2018: 545000, 2019: 555000, 2020: 563500, 2021: 570500, 2022: 700000, 2023: 720000, 2024: 740000, 2025: 760000, 2026: 780000}
+  label: SOURCED
+  verification: "2026 VERIFIED (MLB.com); 2017-2025 PARTIAL (Spotrac CBA breakdown, theScore table, CBS; consistent across sources)"
+  urls:
+    - https://www.spotrac.com/news/_/id/1427/breaking-down-the-new-mlb-cba
+    - https://www.mlb.com/news/mlb-increases-cap-and-floor-in-latest-proposal-sets-2028-target
+  note: "B-Ref Bullpen minimum-salary page blocked (403). 2020 salaries were prorated to 60 games in practice; B-Ref/AP report contractual annual rates."
+
+m2_cbt_payrolls:
+  value: "CBT (luxury-tax) payroll, tax threshold, status, estimated tax bill and roster components for all 30 clubs, 2017-2026 (300 rows)"
+  label: SOURCED
+  verification: PARTIAL
+  party: third-party payroll tracker (author-supplied)
+  author_answer_2026_12_10c: "Source confirmed by the author: Spotrac MLB Luxury Tax tracker, one table per season 2017-2026, exported and transcribed by the author. (Two earlier replies were placeholders.)"
+  source: "Spotrac, MLB Luxury Tax tracker (https://www.spotrac.com/mlb/tax/), one table per season 2017-2026; exported and transcribed by the author. Not re-verified from this environment (spotrac.com blocks automated access; not bypassed)."
+  url: "https://www.spotrac.com/mlb/tax/"
+  redistribution: "Spotrac data is proprietary and its terms likely do not allow redistribution. The raw CSV and team-level copies are NOT published. Only derived tables, figures and summary statistics are, with attribution 'Source: Spotrac'. Rebuild instructions: DATA_ACCESS.md."
+  provided: 2026-12-09
+  file: data/raw/payrolls/mlb_cbt_payrolls_2017_2026.csv
+  sha256: 1bf5bc38b23a3a85c91ae5e36ffc95e6a00f1d8f7474869dd6803f786da1753c
+  limitation: "Transcribed by the author from a printed CSV of the source website (not a direct export). Transcription errors are possible. Mitigated by validation: every arithmetic identity holds to $1; thresholds match the CBA; 2026 floor/cap groups match MLB's own statements (same 12 and 8 clubs; dollar gaps within 4%). See outputs/tables/m2_validation.csv."
+  known_quirks: "2020 NYY/HOU/CHC 'Non-Tax' above $208M (prorated 60-game tax; kept as-is). 2026 SF Active/Injured look swapped (components not used for SF 2026)."

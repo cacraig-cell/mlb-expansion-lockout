@@ -1,0 +1,3 @@
+group,n_mlb,n_m2_by_level,same_clubs,m2_total_musd,mlb_implied_total_musd,m2_gap_to_level_musd,mlb_stated_gap_musd,gap_ratio,label
+floor,12,12,True,1500.5799499999998,1526.4,661.8200499999998,636.0,1.0405975628930815,ESTIMATED
+cap,8,8,True,2573.389687,2593.6,507.78968699999996,528.0,0.9617228920454545,ESTIMATED

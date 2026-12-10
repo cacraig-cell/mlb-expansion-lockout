@@ -1,0 +1,4 @@
+beta_dist,wins_p05,wins_p50,wins_p95,mean,label,note
+uniform,0.9144036390223091,1.8645743413449298,2.8222640404066506,1.8676430861072542,ESTIMATED,"mean wins/season gained by the 12 clubs below the floor, cap+floor, 30 clubs"
+tri_low,0.861029791696504,1.4260409504809637,2.4577602806495906,1.515290283271066,ESTIMATED,"mean wins/season gained by the 12 clubs below the floor, cap+floor, 30 clubs"
+tri_high,1.285016901226696,2.303865754471148,2.8732362983810593,2.220196946184246,ESTIMATED,"mean wins/season gained by the 12 clubs below the floor, cap+floor, 30 clubs"

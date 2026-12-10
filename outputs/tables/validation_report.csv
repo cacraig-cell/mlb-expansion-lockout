@@ -1,0 +1,25 @@
+check,status,detail
+team_count_per_season,PASS,mismatched seasons: []
+total_W_equals_total_L,PASS,seasons: []
+games_per_team_162,PASS,"odd medians: {}; 1994=114.0, 1995=144.0, 2020=60.0"
+playoff_team_count,PASS,mismatch: {}
+one_ws_champion,PASS,mismatch: {}
+no_nulls_key_columns,PASS,"{'W': 0, 'L': 0, 'win_pct': 0, 'payroll': 0, 'market_pop': 0, 'payroll_coverage': 0}"
+lahman_vs_statsapi_wins,PASS,938 matched team-seasons; 0 differ []
+bref_vs_lahman_payroll_1990_2016,PASS,B-Ref reconstruction / Lahman official total ranges 0.949-1.031
+bref_vs_AP_payroll_2017_2026,PASS,B-Ref reconstruction / (AP avg x count) ranges 0.874-1.009
+calibration_2026_floor_teams,PASS,"captured 764M / min-imputed 1,096M vs MLB CBT-basis 1,526M (ratios 0.50 / 0.72); gap = CBT basis (AAV + benefits) + end-of-season moves + missing salaries. Unmapped teams: none"
+calibration_2026_cap_teams,PASS,"captured 1,937M / min-imputed 2,108M vs MLB CBT-basis 2,594M (ratios 0.75 / 0.81); gap = CBT basis (AAV + benefits) + end-of-season moves + missing salaries. Unmapped teams: none"
+player_season_unique,PASS,"46,862 rows"
+league_WAR_per_season_plausible,WARN,bWAR per full season 866-1001 (B-Ref scale ~1000 per 2430 games)
+forty_man_le_40_excl_60day_IL,PASS,max per team 41 (41 = same-day transaction timing)
+forty_man_optioned_count,PASS,"'Reassigned to Minors' (optioned 40-man): {'midseason_2025': 322, 'midseason_2026': 296}"
+NBA_one_champion,PASS,seasons without exactly 1: {}
+NBA_team_counts,PASS,range 27-30 (expected 27-30)
+NBA_mean_win_pct,PASS,mean win% range 0.495-0.500 (NHL points% > .5 by design: OT-loss points)
+NFL_one_champion,PASS,seasons without exactly 1: {}
+NFL_team_counts,PASS,range 31-32 (expected 31-32)
+NFL_mean_win_pct,PASS,mean win% range 0.500-0.501 (NHL points% > .5 by design: OT-loss points)
+NHL_one_champion,PASS,seasons without exactly 1: {}
+NHL_team_counts,PASS,range 21-32 (expected 21-32)
+NHL_mean_win_pct,PASS,mean win% range 0.500-0.562 (NHL points% > .5 by design: OT-loss points)

@@ -1,0 +1,17 @@
+body { font-family: Georgia, "Times New Roman", serif; max-width: 46em; margin: 2em auto; padding: 0 1em;
+       line-height: 1.55; color: #191919; font-size: 16px; }
+h1, h2, h3 { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; line-height: 1.25; }
+h1 { font-size: 1.45em; margin-top: 2em; }
+h2 { font-size: 1.15em; margin-top: 1.6em; }
+header h1.title { font-size: 1.8em; margin-top: 0.5em; }
+p.subtitle { font-size: 1.1em; color: #444; }
+img { max-width: 100%; display: block; margin: 1em auto 0.2em; }
+figcaption { font-size: 0.85em; color: #555; text-align: center; margin-bottom: 1.2em; }
+table { border-collapse: collapse; font-size: 0.78em; margin: 1em 0; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 3px 6px; text-align: left; vertical-align: top; }
+th { border-bottom: 2px solid #999; }
+code { font-size: 0.88em; background: #f4f4f4; padding: 0 3px; }
+#TOC { font-size: 0.85em; background: #fafafa; padding: 0.5em 1.5em; border-left: 3px solid #257de0; }
+.csl-entry { margin-bottom: 0.5em; padding-left: 2em; text-indent: -2em; }
+@media print { body { max-width: none; font-size: 11pt; } img { max-height: 4.2in; page-break-inside: avoid; }
+  h1 { page-break-after: avoid; } }

@@ -1,0 +1,14 @@
+check,status,detail
+all_team_codes_mapped,PASS,unmapped: []
+30_unique_franchises_x_10_seasons,PASS,"seasons=10, rows=300, per-season franchises=[np.int64(30)]"
+oak_ath_single_franchise,PASS,"OAK seasons [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]; ATH seasons [2025, 2026]"
+ranks_1_to_30,PASS,each season ranks 1..30
+payroll_descending_by_rank,PASS,violations: []
+one_threshold_per_season,PASS,
+thresholds_match_cba_2022_26,PASS,mismatched seasons [] (CBA Art. XXIII(B)(2) 2022-26)
+payroll_plus_bill_equals_total,PASS,max abs error $0
+2026_tax_space_equals_threshold_minus_payroll,PASS,max abs error $0
+payers_have_tax_status_ex2020,PASS,53 club-seasons over threshold outside 2020
+QUIRK_2020_over_threshold_but_non_tax,FLAG,"NYY, HOU, CHC > $208M yet 'Non-Tax': consistent with the prorated 60-game tax computation; source behaviour kept as-is"
+QUIRK_2026_SF_active_injured_swapped,FLAG,SF 2026 Active $10.8M vs Injured $149.6M: suspect swap; component columns not used for SF 2026 (total unaffected)
+components_le_total,FLAG,components/total share median 0.83 (non-roster items such as benefits make up the rest; Active column blank in 2017-18)

@@ -1,0 +1,8 @@
+scenario,name,clubs,p_both_better,label
+SQ_32,Status quo + expansion,32,0.99905,ESTIMATED
+CF_32,Cap + floor + expansion (carryover),32,0.6184,ESTIMATED
+CFE_32,Cap + floor + expansion (escrow),32,0.4853,ESTIMATED
+CAP_32,Cap only + expansion,32,0.0009,ESTIMATED
+CF_30,"Cap + floor, 30 clubs",30,0.0,ESTIMATED
+CFE_30,"Cap + floor (escrow), 30 clubs",30,0.0,ESTIMATED
+CAP_30,"Cap only, 30 clubs",30,0.0,ESTIMATED

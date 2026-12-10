@@ -1,0 +1,11 @@
+parameter,label,low_value,high_value,outcome,base,at_low,at_high,swing,units,tag
+first_season,First expansion season,2029.0,2032.0,both_margin,705.341997857141,625.6733755068819,853.7849136268776,228.11153811999569,PV 2026 $M (owner: per owner),ESTIMATED
+central_share,Central revenue share,0.25,0.45,both_margin,705.341997857141,975.050857404396,435.6331383098857,539.4177190945104,PV 2026 $M (owner: per owner),ESTIMATED
+fee_busd,Expansion fee per club ($B),1.5,3.5,both_margin,705.341997857141,125.1168439946805,705.341997857141,580.2251538624605,PV 2026 $M (owner: per owner),ESTIMATED
+new_national_incr,Incremental national revenue,0.0,0.06,both_margin,705.341997857141,55.342402507711085,1357.5767992097503,1302.2343967020392,PV 2026 $M (owner: per owner),ESTIMATED
+growth,Revenue growth,0.0,0.05,both_margin,705.341997857141,1409.7455682693649,82.77904769778183,1326.966520571583,PV 2026 $M (owner: per owner),ESTIMATED
+new_rev_rel_median,New-club revenue vs median,0.6,1.1,both_margin,705.341997857141,-368.723584135577,1017.8512678091644,1386.574851944741,PV 2026 $M (owner: per owner),ESTIMATED
+discount,Discount rate,0.06,0.12,both_margin,705.341997857141,1506.8670684473766,-305.0312655959356,1811.898334043312,PV 2026 $M (owner: per owner),ESTIMATED
+revenue_2026_busd,2026 league revenue ($B),12.1,13.3,both_margin,705.341997857141,271.666933282746,-1308.3375824076563,2013.679580264797,PV 2026 $M (owner: per owner),ESTIMATED
+horizon,Horizon (years),10.0,30.0,both_margin,705.341997857141,2231.403587734559,-328.04398865729604,2559.447576391856,PV 2026 $M (owner: per owner),ESTIMATED
+rev_def_ratio,MLB revenue definition / $12.9B,0.9,1.05,both_margin,705.341997857141,-2255.9220880180524,-2621.7904893653413,3327.1324872224823,PV 2026 $M (owner: per owner),ESTIMATED

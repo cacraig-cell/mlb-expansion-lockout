@@ -1,0 +1,4 @@
+season,ap_basis,n,corr,league_cbt_musd,league_ap_musd,ratio_league,ratio_team_median,gap_team_median_musd,gap_team_p10_musd,gap_team_p90_musd,label,note
+2021,opening_day,30,0.9768052251329691,4518.462725,3825.147026,1.181252039277823,1.193407160511121,21.2001825,9.000012400000001,40.2304666,ESTIMATED,"CBT = AAV (+ benefits, bonuses) vs AP = cash salary + prorated bonuses"
+2023,opening_day,30,0.984973534759768,5794.568079,4806.944211,1.2054577346123478,1.2232461453119399,33.3067805,19.007233000000003,51.1676509,ESTIMATED,"CBT = AAV (+ benefits, bonuses) vs AP = cash salary + prorated bonuses"
+2024,final_regular,30,0.9679813658828639,5924.083651,5158.23837,1.1484703160393108,1.172472126940678,21.8844665,9.962140100000001,42.86403470000001,ESTIMATED,"CBT = AAV (+ benefits, bonuses) vs AP = cash salary + prorated bonuses"

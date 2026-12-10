@@ -1,0 +1,58 @@
+parameter,label,low_value,high_value,outcome,base,at_low,at_high,swing,units,tag
+fee_busd,Expansion fee per club ($B),1.5,3.5,players_nash,2551.842442142021,2261.7298652107906,2551.842442142021,290.11257693123025,PV 2026 $M (owner: per owner),ESTIMATED
+fee_busd,Expansion fee per club ($B),1.5,3.5,owner_package,23.511399928571368,4.1705614664893496,23.511399928571368,19.34083846208202,PV 2026 $M (owner: per owner),ESTIMATED
+fee_busd,Expansion fee per club ($B),1.5,3.5,both_margin,705.341997857141,125.1168439946805,705.341997857141,580.2251538624605,PV 2026 $M (owner: per owner),ESTIMATED
+first_season,First expansion season,2029.0,2032.0,players_nash,2551.842442142021,2620.709179172186,2423.5261873515074,197.18299182067858,PV 2026 $M (owner: per owner),ESTIMATED
+first_season,First expansion season,2029.0,2032.0,owner_package,23.511399928571368,20.85577918356273,28.45949712089592,7.60371793733319,PV 2026 $M (owner: per owner),ESTIMATED
+first_season,First expansion season,2029.0,2032.0,both_margin,705.341997857141,625.6733755068819,853.7849136268776,228.11153811999566,PV 2026 $M (owner: per owner),ESTIMATED
+central_share,Central revenue share,0.25,0.45,players_nash,2551.842442142021,2771.0523625946016,2332.6325216894384,438.41984090516326,PV 2026 $M (owner: per owner),ESTIMATED
+central_share,Central revenue share,0.25,0.45,owner_package,23.511399928571368,32.501695246813206,14.521104610329523,17.980590636483683,PV 2026 $M (owner: per owner),ESTIMATED
+central_share,Central revenue share,0.25,0.45,both_margin,705.341997857141,975.0508574043961,435.6331383098857,539.4177190945104,PV 2026 $M (owner: per owner),ESTIMATED
+new_rev_rel_median,New-club revenue vs median,0.6,1.1,players_nash,2551.842442142021,1570.9906427842247,3150.1101661780267,1579.119523393802,PV 2026 $M (owner: per owner),ESTIMATED
+new_rev_rel_median,New-club revenue vs median,0.6,1.1,owner_package,23.511399928571368,-12.290786137852567,33.92837559363881,46.21916173149138,PV 2026 $M (owner: per owner),ESTIMATED
+new_rev_rel_median,New-club revenue vs median,0.6,1.1,both_margin,705.341997857141,-368.723584135577,1017.8512678091643,1386.5748519447413,PV 2026 $M (owner: per owner),ESTIMATED
+new_national_incr,Incremental national revenue,0.0,0.06,players_nash,2551.842442142021,1924.104942664166,3179.5799416198706,1255.4749989557047,PV 2026 $M (owner: per owner),ESTIMATED
+new_national_incr,Incremental national revenue,0.0,0.06,owner_package,23.511399928571368,1.8447467502570363,45.25255997365834,43.407813223401305,PV 2026 $M (owner: per owner),ESTIMATED
+new_national_incr,Incremental national revenue,0.0,0.06,both_margin,705.341997857141,55.342402507711085,1357.5767992097503,1302.2343967020392,PV 2026 $M (owner: per owner),ESTIMATED
+discount,Discount rate,0.06,0.12,players_nash,2551.842442142021,3423.99345521087,1390.3122055060883,2033.6812497047815,PV 2026 $M (owner: per owner),ESTIMATED
+discount,Discount rate,0.06,0.12,owner_package,23.511399928571368,50.22890228157922,-10.167708853197853,60.39661113477707,PV 2026 $M (owner: per owner),ESTIMATED
+discount,Discount rate,0.06,0.12,both_margin,705.341997857141,1506.8670684473766,-305.03126559593557,1811.8983340433122,PV 2026 $M (owner: per owner),ESTIMATED
+growth,Revenue growth,0.0,0.05,players_nash,2551.842442142021,2341.791112296097,2738.620429954452,396.8293176583552,PV 2026 $M (owner: per owner),ESTIMATED
+growth,Revenue growth,0.0,0.05,owner_package,23.511399928571368,46.99151894231216,2.759301589926061,44.2322173523861,PV 2026 $M (owner: per owner),ESTIMATED
+growth,Revenue growth,0.0,0.05,both_margin,705.341997857141,1409.7455682693649,82.77904769778183,1326.966520571583,PV 2026 $M (owner: per owner),ESTIMATED
+revenue_2026_busd,2026 league revenue ($B),12.1,13.3,players_nash,2551.842442142021,2502.1840458347374,2576.671640295661,74.48759446092345,PV 2026 $M (owner: per owner),ESTIMATED
+revenue_2026_busd,2026 league revenue ($B),12.1,13.3,owner_package,23.511399928571368,157.75670527955762,-43.61125274692188,201.3679580264795,PV 2026 $M (owner: per owner),ESTIMATED
+revenue_2026_busd,2026 league revenue ($B),12.1,13.3,both_margin,705.341997857141,271.66693328274596,-1308.3375824076563,2013.6795802647973,PV 2026 $M (owner: per owner),ESTIMATED
+beta_nash,Players' bargaining power (beta),0.3,0.7,players_nash,2551.842442142021,1531.1054652852126,3572.579418998829,2041.4739537136165,PV 2026 $M (owner: per owner),ESTIMATED
+beta_nash,Players' bargaining power (beta),0.3,0.7,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+beta_nash,Players' bargaining power (beta),0.3,0.7,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+rev_def_ratio,MLB revenue definition / $12.9B,0.9,1.05,players_nash,2551.842442142021,2551.842442142021,2551.8424421420214,4.547473508864641e-13,PV 2026 $M (owner: per owner),ESTIMATED
+rev_def_ratio,MLB revenue definition / $12.9B,0.9,1.05,owner_package,23.511399928571368,245.32023241006985,-87.39301631217805,332.7132487222479,PV 2026 $M (owner: per owner),ESTIMATED
+rev_def_ratio,MLB revenue definition / $12.9B,0.9,1.05,both_margin,705.341997857141,-2255.9220880180524,-2621.7904893653413,3327.1324872224823,PV 2026 $M (owner: per owner),ESTIMATED
+phi_new_rev,Players' share on new-club revenue,0.5,1.0,players_nash,2551.842442142021,2551.842442142021,2551.842442142021,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+phi_new_rev,Players' share on new-club revenue,0.5,1.0,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+phi_new_rev,Players' share on new-club revenue,0.5,1.0,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+new_pay_pctile,New-club payroll percentile,0.1,0.5,players_nash,2551.842442142021,2551.842442142021,2551.8424421420204,4.547473508864641e-13,PV 2026 $M (owner: per owner),ESTIMATED
+new_pay_pctile,New-club payroll percentile,0.1,0.5,owner_package,23.511399928571368,23.511399928571368,20.565356631097938,2.9460432974734303,PV 2026 $M (owner: per owner),ESTIMATED
+new_pay_pctile,New-club payroll percentile,0.1,0.5,both_margin,705.341997857141,705.341997857141,616.9606989329382,88.38129892420284,PV 2026 $M (owner: per owner),ESTIMATED
+var_cost_share,Owner avoidable cost share,0.1,0.5,players_nash,2551.842442142021,2551.842442142021,2551.842442142021,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+var_cost_share,Owner avoidable cost share,0.1,0.5,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+var_cost_share,Owner avoidable cost share,0.1,0.5,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+post_stop_hit,Post-stoppage revenue hit,0.0,0.05,players_nash,2551.842442142021,2551.842442142021,2551.842442142021,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+post_stop_hit,Post-stoppage revenue hit,0.0,0.05,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+post_stop_hit,Post-stoppage revenue hit,0.0,0.05,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+owner_rev_loss_share,Revenue lost per lost game,0.8,1.0,players_nash,2551.842442142021,2551.842442142021,2551.842442142021,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+owner_rev_loss_share,Revenue lost per lost game,0.8,1.0,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+owner_rev_loss_share,Revenue lost per lost game,0.8,1.0,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+aaa_salary,AAA salary,30000.0,60000.0,players_nash,2551.842442142021,2555.797180664633,2543.9329650967975,11.864215567835345,PV 2026 $M (owner: per owner),ESTIMATED
+aaa_salary,AAA salary,30000.0,60000.0,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+aaa_salary,AAA salary,30000.0,60000.0,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+forty_minor_salary,40-man minor salary,57000.0,120000.0,players_nash,2551.842442142021,2551.842442142021,2551.842442142021,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+forty_minor_salary,40-man minor salary,57000.0,120000.0,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+forty_minor_salary,40-man minor salary,57000.0,120000.0,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+horizon,Horizon (years),10.0,30.0,players_nash,2551.842442142021,2303.8971680749564,2664.475293913277,360.5781258383204,PV 2026 $M (owner: per owner),ESTIMATED
+horizon,Horizon (years),10.0,30.0,owner_package,23.511399928571368,74.38011959115197,-10.934799621909868,85.31491921306184,PV 2026 $M (owner: per owner),ESTIMATED
+horizon,Horizon (years),10.0,30.0,both_margin,705.341997857141,2231.403587734559,-328.04398865729604,2559.4475763918554,PV 2026 $M (owner: per owner),ESTIMATED
+games_lost,Games lost in 2027 (0 / 162),0.0,162.0,players_nash,2551.842442142021,2551.842442142021,1789.2479383262908,762.5945038157301,PV 2026 $M (owner: per owner),ESTIMATED
+games_lost,Games lost in 2027 (0 / 162),0.0,162.0,owner_package,23.511399928571368,23.511399928571368,23.511399928571368,0.0,PV 2026 $M (owner: per owner),ESTIMATED
+games_lost,Games lost in 2027 (0 / 162),0.0,162.0,both_margin,705.341997857141,705.341997857141,705.341997857141,0.0,PV 2026 $M (owner: per owner),ESTIMATED
